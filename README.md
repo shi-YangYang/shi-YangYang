@@ -81,7 +81,6 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/markdown/8B949E"><img src="https://cdn.simpleicons.org/markdown/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agents-md"><strong>agents-md</strong></a><br>Agent 工程规范集合：以规格驱动开发约束项目全流程，并给出网页与前端组件的设计准则</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -94,7 +93,6 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/googlechrome/4285F4"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/plus-extractor"><strong>plus-extractor</strong></a><br>浏览器扩展配合本地中继，一键提取 Plus 直卡链接，支持 Chrome 与 Edge</td>
-<td width="50%"></td>
 </tr>
 </table>
 
@@ -112,7 +110,6 @@
 <table>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/lenovo/E2231A"><img src="https://cdn.simpleicons.org/lenovo/E2231A" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/HRX-FanControl"><strong>HRX-FanControl</strong></a><br>联想 ThinkSystem 服务器的温度监控与五级风扇控制：终端查看温度与转速，可在自动与手动档位间切换</td>
-<td width="50%"></td>
 </tr>
 </table>
 
