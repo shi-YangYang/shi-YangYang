@@ -64,7 +64,6 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/android/3DDC84"><img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/TapPilot"><strong>TapPilot</strong></a><br>用 LLM 从电脑操控 Android：读取无障碍树理解界面，USB 与 WSS 双通道，可通过 MCP 接入任意 Agent</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tauri/24C8D8"><img src="https://cdn.simpleicons.org/tauri/24C8D8" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/VergeN"><strong>VergeN</strong></a><br>企业 VPN 客户端与运维面板：桌面端采用 Tauri 与 Rust，配套 Android 客户端与 Go 服务端，自动构建出包</td>
 </tr>
 </table>
 
@@ -109,6 +108,7 @@
 
 <table>
 <tr>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tauri/24C8D8"><img src="https://cdn.simpleicons.org/tauri/24C8D8" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/VergeN"><strong>VergeN</strong></a><br>企业 VPN 客户端与运维面板：桌面端采用 Tauri 与 Rust，配套 Android 客户端与 Go 服务端，自动构建出包</td>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/lenovo/E2231A"><img src="https://cdn.simpleicons.org/lenovo/E2231A" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/HRX-FanControl"><strong>HRX-FanControl</strong></a><br>联想 ThinkSystem 服务器的温度监控与五级风扇控制：终端查看温度与转速，可在自动与手动档位间切换</td>
 </tr>
 </table>
