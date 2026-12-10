@@ -80,6 +80,7 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/markdown/8B949E"><img src="https://cdn.simpleicons.org/markdown/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agents-md"><strong>agents-md</strong></a><br>Agent 工程规范集合：以规格驱动开发约束项目全流程，并给出网页与前端组件的设计准则</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agent-town"><strong>agent-town</strong></a><br>agent 模拟小镇：多个智能体在同一环境中生活与协作的实验场</td>
 </tr>
 </table>
 
@@ -127,6 +128,9 @@
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/gpt-unregulated"><strong>gpt-unregulated</strong></a><br>面向 Codex 的提示词部署与评测工具：版本化下发模型指令，用固定数据与分层门禁验证效果</td>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/opencode/8B949E"><img src="https://cdn.simpleicons.org/opencode/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/opencode-speak-freely"><strong>opencode-speak-freely</strong></a><br>为 OpenCode 补足代码上下文、拆分多阶段流程，并自动修复被拒请求，内置本地 Web UI</td>
+</tr>
+<tr>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/remove-ai-feel"><strong>remove-ai-feel</strong></a><br>弱化 DeepSeek、ChatGPT 的 AI 腔调：通过人设与表达调整，让回复更像真人说话</td>
 </tr>
 </table>
 
