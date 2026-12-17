@@ -59,11 +59,11 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tiktok/FE2C55"><img src="https://cdn.simpleicons.org/tiktok/FE2C55" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/ds-tiktok-live"><strong>ds-tiktok-live</strong></a><br>抖音直播的桌面 AI 伴侣：读取弹幕与礼物并语音应答，字幕同步呈现，附带本地视频创作</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/BigFatFish"><strong>BigFatFish</strong></a><br>可长期陪伴、持续积累记忆的 AI 伙伴：覆盖桌面与 Web，也能接入 QQ、B 站与抖音，各入口共享人格与记忆</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tiktok/FE2C55"><img src="https://cdn.simpleicons.org/tiktok/FE2C55" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/ds-tiktok-live"><strong>ds-tiktok-live</strong></a><br>抖音直播的桌面 AI 伴侣：弹幕与礼物语音应答、字幕同步，内置 Agent 工作区与本地 AI 视频创作</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/BigFatFish"><strong>BigFatFish</strong></a><br>可长期陪伴、积累记忆的 AI 鱼：桌面聊天，也可接入 QQ、B 站与抖音</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/android/3DDC84"><img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/TapPilot"><strong>TapPilot</strong></a><br>用 LLM 从电脑操控 Android：读取无障碍树理解界面，USB 与 WSS 双通道，可通过 MCP 接入任意 Agent</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/android/3DDC84"><img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/TapPilot"><strong>TapPilot</strong></a><br>用电脑控制 Android 的 AI 助手：读取原生界面语义而非截图，USB 或扫码连接，可接 MCP</td>
 </tr>
 </table>
 
@@ -71,16 +71,19 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/work-assistant-agent"><strong>work-assistant-agent</strong></a><br>把 AI Agent 带进团队日常：管理任务与日报周报，将会议录音转写并整理成结构化纪要</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/typescript/3178C6"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/AI-Frontier-Radar"><strong>AI-Frontier-Radar</strong></a><br>本地优先的 AI 前沿资讯雷达：聚合 X 账号、官方博客与 RSS，支持多渠道推送并内置本地控制台</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/work-assistant-agent"><strong>work-assistant-agent</strong></a><br>开源 AI 工作助手 Noria：对话中查资料、分析、起草并生成文件，附会议录音转写与 AI 纪要</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/typescript/3178C6"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/AI-Frontier-Radar"><strong>AI-Frontier-Radar</strong></a><br>本地优先的 AI 消息雷达：聚合 X、博客、RSS、GitHub Trending 与 HF 论文，按规则多渠道推送</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/openlab"><strong>openlab</strong></a><br>开源科研 Agent 框架：把文献挖掘、假设生成、实验设计与论文写作连成一条完整流程</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/typescript/3178C6"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/jobpilot-agent"><strong>jobpilot-agent</strong></a><br>可解释的 AI 求职助手：岗位分析、人岗匹配、投递跟踪与面试准备</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/openlab"><strong>openlab</strong></a><br>开源科研 Agent 框架：文献挖掘、假设生成、实验设计与论文写作的全流程自动化</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/typescript/3178C6"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/jobpilot-agent"><strong>jobpilot-agent</strong></a><br>面向中文技术岗的本地求职助手：岗位评估、BOSS 沟通投递与面试跟踪</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/markdown/8B949E"><img src="https://cdn.simpleicons.org/markdown/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agents-md"><strong>agents-md</strong></a><br>Agent 工程规范集合：以规格驱动开发约束项目全流程，并给出网页与前端组件的设计准则</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agent-town"><strong>agent-town</strong></a><br>agent 模拟小镇：多个智能体在同一环境中生活与协作的实验场</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/markdown/8B949E"><img src="https://cdn.simpleicons.org/markdown/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agents-md"><strong>agents-md</strong></a><br>面向编码 Agent 的规则集：AGENTS.md 约定协作、实现与验收，附前后端设计规范</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agent-town"><strong>agent-town</strong></a><br>agent 模拟小镇：多个智能体在同一环境生活与协作的实验场</td>
+</tr>
+<tr>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/spark-harness"><strong>spark-harness</strong></a><br>基于 DeepSeek Harness 的团队 Agent 框架：让彼此的 agent harness 直接对话协作</td>
 </tr>
 </table>
 
@@ -88,11 +91,11 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/figma/F24E1E"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/ai-interface-studio"><strong>ai-interface-studio</strong></a><br>面向 Codex 的界面设计 Skill：将产品想法转化为 UI/UX 方案、页面设计图与可交互的前端预览</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/javascript/F7DF1E"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/utility-site"><strong>utility-site</strong></a><br>工具站点合集：每个小工具拥有独立的目录、依赖与构建，互不影响</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/figma/F24E1E"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/ai-interface-studio"><strong>ai-interface-studio</strong></a><br>面向 Codex 的界面设计 Skill：从产品想法到 UI/UX 方案与可交互前端原型</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/javascript/F7DF1E"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/utility-site"><strong>utility-site</strong></a><br>工具合集：语音样本采集、截图记账、Logo 投票等小工具各自独立目录与构建</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/googlechrome/4285F4"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/plus-extractor"><strong>plus-extractor</strong></a><br>浏览器扩展配合本地中继，一键提取 Plus 直卡链接，支持 Chrome 与 Edge</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/googlechrome/4285F4"><img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/plus-extractor"><strong>plus-extractor</strong></a><br>Chrome 与 Edge 扩展：把书签脚本封装成带登录检测与确认步骤的 Plus 结账助手</td>
 </tr>
 </table>
 
@@ -100,8 +103,8 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/nextdotjs/8B949E"><img src="https://cdn.simpleicons.org/nextdotjs/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/personal-site"><strong>personal-site</strong></a><br>自托管双语个人站：包含博客、终端与站内 Agent，基于 Next.js 与 FastAPI，以单个容器部署</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/postgresql/4169E1"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/LittleBlueBook-Web"><strong>LittleBlueBook-Web</strong></a><br>「小蓝书」社区全栈实现：Next.js 搭配 PostgreSQL 与 Redis，Docker 一键启动</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/nextdotjs/8B949E"><img src="https://cdn.simpleicons.org/nextdotjs/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/personal-site"><strong>personal-site</strong></a><br>自托管双语个人站模板：毛玻璃界面、访客终端与站内 Agent，单容器部署</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/postgresql/4169E1"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/LittleBlueBook-Web"><strong>LittleBlueBook-Web</strong></a><br>「小蓝书」面向男性用户的 Web 内容社区：Next.js + NestJS + PostgreSQL + Redis 全栈，支持发帖、互动、搜索、通知与私信</td>
 </tr>
 </table>
 
@@ -109,8 +112,8 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tauri/24C8D8"><img src="https://cdn.simpleicons.org/tauri/24C8D8" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/VergeN"><strong>VergeN</strong></a><br>企业 VPN 客户端与运维面板：桌面端采用 Tauri 与 Rust，配套 Android 客户端与 Go 服务端，自动构建出包</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/lenovo/E2231A"><img src="https://cdn.simpleicons.org/lenovo/E2231A" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/HRX-FanControl"><strong>HRX-FanControl</strong></a><br>联想 ThinkSystem 服务器的温度监控与五级风扇控制：终端查看温度与转速，可在自动与手动档位间切换</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/tauri/24C8D8"><img src="https://cdn.simpleicons.org/tauri/24C8D8" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/VergeN"><strong>VergeN</strong></a><br>基于 clash-verge 二次开发的企业 VPN：Tauri 桌面端、Android 客户端与 Go 运维面板</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/lenovo/E2231A"><img src="https://cdn.simpleicons.org/lenovo/E2231A" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/HRX-FanControl"><strong>HRX-FanControl</strong></a><br>联想 ThinkSystem 服务器的温度监控与五级风扇控制，支持自动温控、L5 邮件告警与本地日志</td>
 </tr>
 </table>
 
@@ -118,19 +121,20 @@
 
 <table>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/pytorch/EE4C2C"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/malecns_lab"><strong>malecns_lab</strong></a><br>基于 MaleCNS 果蝇连接组的研究平台：训练脉冲神经网络，观察神经活动并开展具身控制实验</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/pytorch/EE4C2C"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/malecns_lab"><strong>malecns_lab</strong></a><br>基于 MaleCNS 果蝇连接组的研究平台：脉冲神经网络训练、神经活动观察与具身控制实验</td>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/ros/8B949E"><img src="https://cdn.simpleicons.org/ros/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/malecns-x2"><strong>malecns-x2</strong></a><br>基于智元 X2 机器人开发的果蝇模型，延续 MaleCNS 连接组研究</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/Student-System"><strong>Student-System</strong></a><br>课程设计项目：基于 Python 与 MySQL 的学生管理系统</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/dsh-token-dashboard"><strong>dsh-token-dashboard</strong></a><br>DeepSeek Harness 用量看板：汇总跨会话与子代理的 Token 消耗、费用与请求延迟，并呈现历史趋势</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/Student-System"><strong>Student-System</strong></a><br>课程设计：基于 Python 与 MySQL 的学生管理系统</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/dsh-token-dashboard"><strong>dsh-token-dashboard</strong></a><br>DSH 原生插件：跨会话、模型与子代理的 Token 用量与费用统计，含活动热力图与请求日志</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/gpt-unregulated"><strong>gpt-unregulated</strong></a><br>面向 Codex 的提示词部署与评测工具：版本化下发模型指令，用固定数据与分层门禁验证效果</td>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/opencode/8B949E"><img src="https://cdn.simpleicons.org/opencode/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/opencode-speak-freely"><strong>opencode-speak-freely</strong></a><br>为 OpenCode 补足代码上下文、拆分多阶段流程，并自动修复被拒请求，内置本地 Web UI</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/gpt-unregulated"><strong>gpt-unregulated</strong></a><br>面向 Codex 的提示词部署与评测工具：版本化下发模型指令，用固定数据与分层门禁验证</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/opencode/8B949E"><img src="https://cdn.simpleicons.org/opencode/8B949E" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/opencode-speak-freely"><strong>opencode-speak-freely</strong></a><br>为 OpenCode 补足代码上下文与多阶段流程，并自动修复被拒请求，内置本地 Web UI</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/remove-ai-feel"><strong>remove-ai-feel</strong></a><br>弱化 DeepSeek、ChatGPT 的 AI 腔调：通过人设与表达调整，让回复更像真人说话</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/remove-ai-feel"><strong>remove-ai-feel</strong></a><br>去除 DeepSeek、ChatGPT 的 AI 味：提示词包、确定性检测与一次性改写</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/dsh-unregulated"><strong>dsh-unregulated</strong></a><br>DSH 一键破甲插件：解包宿主、打全部补丁并注入提示词，换包重启后生效</td>
 </tr>
 </table>
 
