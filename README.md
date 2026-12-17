@@ -173,10 +173,7 @@
 ## 📫 联系我
 
 <div align="center">
-  <a href="https://github.com/shi-YangYang"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://feng-qingyang.top"><img src="https://img.shields.io/badge/-个人网站-34D399?style=for-the-badge&logo=react&logoColor=white" alt="个人网站" /></a>
   <a href="https://fengqingyang.blog.csdn.net"><img src="https://img.shields.io/badge/-CSDN-CF000E?style=for-the-badge&logo=csdn&logoColor=white" alt="CSDN" /></a>
-  <a href="https://wpa.qq.com/msgrd?v=3&uin=1600472625&site=qq&menu=yes"><img src="https://img.shields.io/badge/-QQ-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="QQ" /></a>
 </div>
 
 <div align="center">
