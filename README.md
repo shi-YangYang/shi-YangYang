@@ -64,6 +64,7 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/android/3DDC84"><img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/TapPilot"><strong>TapPilot</strong></a><br>用电脑控制 Android 的 AI 助手：读取原生界面语义而非截图，USB 或扫码连接，可接 MCP</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/go/00ADD8"><img src="https://cdn.simpleicons.org/go/00ADD8" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/open-desktop"><strong>open-desktop</strong></a><br>免费开源的远程桌面：手机、平板与电脑互控桌面、传输文件并同步剪贴板，支持自建中转与 P2P 直连</td>
 </tr>
 </table>
 
@@ -83,7 +84,7 @@
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/python/3776AB"><img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/agent-town"><strong>agent-town</strong></a><br>agent 模拟小镇：多个智能体在同一环境生活与协作的实验场</td>
 </tr>
 <tr>
-<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/spark-harness"><strong>spark-harness</strong></a><br>基于 DeepSeek Harness 的团队 Agent 框架：让彼此的 agent harness 直接对话协作</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/spark-harness"><strong>spark-harness</strong></a><br>桌面 AI 助手：读取电脑文件、整理项目资料，并在同事授权后向对方的 AI 提问</td>
 </tr>
 </table>
 
@@ -135,6 +136,9 @@
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/remove-ai-feel"><strong>remove-ai-feel</strong></a><br>去除 DeepSeek、ChatGPT 的 AI 味：提示词包、确定性检测与一次性改写</td>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/dsh-unregulated"><strong>dsh-unregulated</strong></a><br>DSH 一键破甲插件：解包宿主、打全部补丁并注入提示词，换包重启后生效</td>
+</tr>
+<tr>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/dsh-easy-search"><strong>dsh-easy-search</strong></a><br>小洋 Easy Search：免费免 Key 的 DSH 多引擎搜索、网页抓取与研究工具面板，融合原生 web_search / web_fetch</td>
 </tr>
 </table>
 
