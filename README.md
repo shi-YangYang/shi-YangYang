@@ -85,6 +85,7 @@
 </tr>
 <tr>
 <td width="50%"><picture><source srcset="https://cdn.simpleicons.org/deepseek/5786FE"><img src="https://cdn.simpleicons.org/deepseek/5786FE" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/spark-harness"><strong>spark-harness</strong></a><br>桌面 AI 助手：读取电脑文件、整理项目资料，并在同事授权后向对方的 AI 提问</td>
+<td width="50%"><picture><source srcset="https://cdn.simpleicons.org/wechat/07C160"><img src="https://cdn.simpleicons.org/wechat/07C160" width="16" height="16" align="right" alt=""></picture> <a href="https://github.com/shi-YangYang/wx-bridge"><strong>wx-bridge</strong></a><br>微信桥：让 AI 接入微信，打通微信消息与对话</td>
 </tr>
 </table>
 
